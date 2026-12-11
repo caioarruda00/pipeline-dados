@@ -25,9 +25,9 @@ Projeto Final da 3ª VA de Data Science (Engenharia de Software, UniEVANGÉLICA)
 
 | # | Fonte | Publicador | Link | Formato | Data da coleta | Papel |
 |---|---|---|---|---|---|---|
-| 1 | Air Quality API: PM10, PM2.5 e NO₂ por hora (modelo CAMS) | Open-Meteo (dados do Copernicus/ECMWF) | https://open-meteo.com/en/docs/air-quality-api | JSON via API | ver `registro_coleta.csv` | **Principal**, a mesma do trabalho de limpeza |
-| 2 | Historical Weather API: chuva, umidade, temperatura e vento por dia (reanálise ERA5) | Open-Meteo (dados do ECMWF) | https://open-meteo.com/en/docs/historical-weather-api | JSON via API | ver `registro_coleta.csv` | Nova |
-| 3 | Focos de queimadas, arquivos mensais do Brasil | INPE, Programa Queimadas | https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/ | CSV | ver `registro_coleta.csv` | Nova, **de outro publicador** |
+| 1 | Air Quality API: PM10, PM2.5 e NO₂ por hora (modelo CAMS) | Open-Meteo (dados do Copernicus/ECMWF) | https://open-meteo.com/en/docs/air-quality-api | JSON via API | 10/12/2026 | **Principal**, a mesma do trabalho de limpeza |
+| 2 | Historical Weather API: chuva, umidade, temperatura e vento por dia (reanálise ERA5) | Open-Meteo (dados do ECMWF) | https://open-meteo.com/en/docs/historical-weather-api | JSON via API | 10/12/2026 | Nova |
+| 3 | Focos de queimadas, arquivos mensais do Brasil | INPE, Programa Queimadas | https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/ | CSV | 10/12/2026 | Nova, **de outro publicador** |
 
 **Sobre o INPE:** os arquivos mensais completos passam de 100 MB na seca e não cabem no GitHub. Em `dados/brutos/` ficam só as linhas originais, sem alteração, dos focos em Goiás e no entorno de Anápolis. Os arquivos completos podem ser baixados pelo link acima (`focos_mensal_br_202606.csv` a `focos_mensal_br_202611.csv`).
 
@@ -68,7 +68,7 @@ Depois, rode **Kernel → Restart & Run All**. O notebook lê os arquivos de `da
 
 ## Andamento
 
-- [x] **CP1:** fontes escolhidas, extração, limpeza, harmonização da chave e merges validados (`indicator=True`, `validate=`)
+- [x] **CP1:** fontes escolhidas (as sugeridas no enunciado para o Grupo 6), extração, limpeza, harmonização da chave e merges validados (`indicator=True`, `validate=`)
 - [ ] **CP2:** banco SQLite e consultas
 - [ ] **CP3:** EDA, hipóteses e painel
 - [ ] **Entrega final:** pitch (link do vídeo aqui), resumo executivo e slides
