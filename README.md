@@ -18,7 +18,6 @@ Projeto Final da 3ª VA de Data Science (Engenharia de Software, UniEVANGÉLICA)
 | Caio Henrique Duarte de Arruda | 2310187 |
 | Camilla R. Andrade Sousa | 2310795 |
 | Gabriel Mendes Dujardin | 2310006 |
-| Guilherme Miguel Pereira Oliveira | 2310078 |
 | Wendell Novais Campos | 2311441 |
 
 ## Fontes de dados
