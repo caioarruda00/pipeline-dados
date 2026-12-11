@@ -112,3 +112,38 @@ WHERE c.data IS NULL
    OR c.chuva_mm IS NULL
    OR c.umidade_min_pct IS NULL
 ORDER BY a.data;
+
+-- Consulta 07: comparação entre dias com chuva e dias sem chuva (impacto na dispersão de poluentes)
+SELECT
+    CASE
+        WHEN c.chuva_mm > 0 THEN 'Com chuva (> 0 mm)'
+        ELSE 'Sem chuva (0 mm)'
+    END AS condicao_chuva,
+    COUNT(*) AS dias,
+    ROUND(AVG(a.pm25_media), 2) AS pm25_medio,
+    ROUND(AVG(a.pm10_media), 2) AS pm10_medio,
+    ROUND(AVG(a.no2_media), 2) AS no2_medio,
+    ROUND(AVG(COALESCE(f.focos_150km, 0)), 1) AS media_focos_150km
+FROM qualidade_ar a
+INNER JOIN clima c ON a.data = c.data
+LEFT JOIN focos_queimadas f ON a.data = f.data
+GROUP BY condicao_chuva
+ORDER BY condicao_chuva;
+
+-- Consulta 08: classificação dos dias por intensidade de focos no raio de 150 km e relação com PM2.5 e FRP
+SELECT
+    CASE
+        WHEN COALESCE(f.focos_150km, 0) = 0 THEN '1. Sem focos (0)'
+        WHEN f.focos_150km <= 30 THEN '2. Baixo (1 a 30 focos)'
+        WHEN f.focos_150km <= 100 THEN '3. Moderado (31 a 100 focos)'
+        ELSE '4. Alto (> 100 focos)'
+    END AS faixa_focos_150km,
+    COUNT(*) AS dias,
+    ROUND(AVG(a.pm25_media), 2) AS pm25_medio,
+    ROUND(MAX(a.pm25_media), 2) AS pm25_maximo,
+    ROUND(AVG(a.no2_media), 2) AS no2_medio,
+    ROUND(AVG(COALESCE(f.frp_150km, 0)), 1) AS frp_medio_150km
+FROM qualidade_ar a
+LEFT JOIN focos_queimadas f ON a.data = f.data
+GROUP BY faixa_focos_150km
+ORDER BY faixa_focos_150km;

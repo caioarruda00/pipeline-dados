@@ -50,9 +50,14 @@ projeto-grupo06/
 │   ├── 02_etl_sql.ipynb            # (CP2)
 │   └── 03_eda_visualizacao.ipynb   # (CP3)
 ├── sql/
-│   └── consultas.sql               # (CP2)
-├── figuras/
+│   └── consultas.sql               # 8 consultas SQL validadas (CP2)
+├── figuras/                        # 7 gráficos (5 tipos), antes/depois e painel final
 └── docs/
+    ├── dicionario_dados.md         # dicionário de dados do CSV e do SQLite
+    ├── diagrama_pipeline.md        # diagrama Mermaid do fluxo do pipeline
+    ├── diagrama_pipeline.png       # versão em imagem do diagrama do pipeline
+    ├── resumo_executivo.pdf        # resumo executivo de 1 página (Big Idea, gráficos, recomendações e limitações)
+    └── pitch_slides.pdf            # slides de apresentação do projeto
 ```
 
 ## Como rodar
@@ -69,6 +74,6 @@ Depois, rode **Kernel → Restart & Run All**. Repita para `02_etl_sql.ipynb` e 
 ## Andamento
 
 - [x] **CP1:** fontes escolhidas (as sugeridas no enunciado para o Grupo 6), extração, limpeza, harmonização da chave e merges validados (`indicator=True`, `validate=`)
-- [x] **CP2:** banco SQLite (`dados/projeto.db`) com tabelas relacionais e consultas SQL validadas (`notebooks/02_etl_sql.ipynb` e `sql/consultas.sql`)
-- [x] **CP3:** perguntas e hipóteses, análises univariada, bivariada e temporal, números de cada hipótese, limitações e proposta do painel final (`notebooks/03_eda_visualizacao.ipynb`)
-- [ ] **Entrega final:** pitch (link do vídeo aqui), resumo executivo e slides
+- [x] **CP2:** banco SQLite (`dados/projeto.db`) com tabelas relacionais e 8 consultas SQL validadas (`notebooks/02_etl_sql.ipynb` e `sql/consultas.sql`)
+- [x] **CP3:** perguntas e hipóteses, análises univariada, bivariada e temporal, conclusão das hipóteses H1–H5 com números e limitações (`notebooks/03_eda_visualizacao.ipynb`)
+- [x] **Entrega final:** 7 gráficos (5 tipos), exercício de antes e depois, painel final (`figuras/painel_final.png`), dicionário de dados, diagrama do pipeline, resumo executivo (`docs/resumo_executivo.pdf`) e slides (`docs/pitch_slides.pdf`) *(entrega apenas de código e documentação, sem vídeo)*
