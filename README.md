@@ -64,11 +64,11 @@ pip install -r requirements.txt
 jupyter notebook notebooks/01_extracao_integracao.ipynb
 ```
 
-Depois, rode **Kernel → Restart & Run All**. O notebook lê os arquivos de `dados/brutos/` e só acessa a internet se algum deles estiver faltando.
+Depois, rode **Kernel → Restart & Run All**. Repita para `02_etl_sql.ipynb` e `03_eda_visualizacao.ipynb`, nessa ordem. O notebook lê os arquivos de `dados/brutos/` e só acessa a internet se algum deles estiver faltando.
 
 ## Andamento
 
 - [x] **CP1:** fontes escolhidas (as sugeridas no enunciado para o Grupo 6), extração, limpeza, harmonização da chave e merges validados (`indicator=True`, `validate=`)
 - [x] **CP2:** banco SQLite (`dados/projeto.db`) com tabelas relacionais e consultas SQL validadas (`notebooks/02_etl_sql.ipynb` e `sql/consultas.sql`)
-- [ ] **CP3:** EDA, hipóteses e painel
+- [x] **CP3:** perguntas e hipóteses, análises univariada, bivariada e temporal, números de cada hipótese, limitações e proposta do painel final (`notebooks/03_eda_visualizacao.ipynb`)
 - [ ] **Entrega final:** pitch (link do vídeo aqui), resumo executivo e slides
