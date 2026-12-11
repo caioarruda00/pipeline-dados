@@ -69,6 +69,6 @@ Depois, rode **Kernel → Restart & Run All**. O notebook lê os arquivos de `da
 ## Andamento
 
 - [x] **CP1:** fontes escolhidas (as sugeridas no enunciado para o Grupo 6), extração, limpeza, harmonização da chave e merges validados (`indicator=True`, `validate=`)
-- [ ] **CP2:** banco SQLite e consultas
+- [x] **CP2:** banco SQLite (`dados/projeto.db`) com tabelas relacionais e consultas SQL validadas (`notebooks/02_etl_sql.ipynb` e `sql/consultas.sql`)
 - [ ] **CP3:** EDA, hipóteses e painel
 - [ ] **Entrega final:** pitch (link do vídeo aqui), resumo executivo e slides
